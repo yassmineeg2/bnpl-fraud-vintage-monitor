@@ -26,4 +26,4 @@ Blocking/stepping-up high-velocity orders (4+ orders/24h) cuts fraud from **1.72
 - `reports/executive_memo.md` — Concise stakeholder readout and rollout recommendation.
 
 ## Data & Limitations
-Synthetic dataset generated for portfolio demonstration of SQL risk querying, vintage/velocity triage, and unit-economics trade-offs; figures do not represent live Tabby metrics.
+Synthetic dataset generated for portfolio demonstration of SQL risk querying, vintage/velocity triage, and unit-economics trade-offs; figures do not represent live metrics.
